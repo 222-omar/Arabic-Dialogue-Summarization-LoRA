@@ -1,0 +1,17 @@
+# Checkpoints
+arabic-dialogue-summary-lora-*/
+arabic-dialogue-summary-peft-adapter/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
