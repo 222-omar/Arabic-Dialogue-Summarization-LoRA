@@ -9,8 +9,7 @@ Fine-tune **Google's T5Gemma-2-270M** for Arabic dialogue summarization using **
 | **Model** | [google/t5gemma-2-270m-270m](https://huggingface.co/google/t5gemma-2-270m-270m) |
 | **Dataset** | [mohamedemam/Arabic-samsum-dialogsum](https://huggingface.co/datasets/mohamedemam/Arabic-samsum-dialogsum) (24,813 dialogues) |
 | **Method** | LoRA (r=16, α=32) — training only **0.44%** of parameters |
-| **Hardware** | Google Colab T4 GPU (free tier) |
-| **Training Time** | ~15 minutes |
+
 
 </div>
 
